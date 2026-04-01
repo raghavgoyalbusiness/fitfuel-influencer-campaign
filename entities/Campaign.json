@@ -1,0 +1,76 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "product": {
+      "type": "string"
+    },
+    "goal": {
+      "type": "string",
+      "enum": [
+        "Awareness",
+        "Conversion",
+        "UGC",
+        "Mixed"
+      ]
+    },
+    "target_audience": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    },
+    "total_budget_usd": {
+      "type": "number"
+    },
+    "budget_spent_usd": {
+      "type": "number"
+    },
+    "creator_count_target": {
+      "type": "number"
+    },
+    "start_date": {
+      "type": "string"
+    },
+    "end_date": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Planning",
+        "Active",
+        "Completed",
+        "Paused"
+      ]
+    },
+    "hashtags": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "key_messages": {
+      "type": "string"
+    },
+    "dos": {
+      "type": "string"
+    },
+    "donts": {
+      "type": "string"
+    },
+    "submission_deadline": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Campaign"
+}

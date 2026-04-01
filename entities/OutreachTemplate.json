@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "Instagram DM",
+        "TikTok DM",
+        "Email"
+      ]
+    },
+    "creator_tier": {
+      "type": "string",
+      "enum": [
+        "Nano",
+        "Micro",
+        "Mid-tier",
+        "All"
+      ]
+    },
+    "campaign_type": {
+      "type": "string"
+    },
+    "subject_line": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    },
+    "follow_up_body": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "OutreachTemplate"
+}

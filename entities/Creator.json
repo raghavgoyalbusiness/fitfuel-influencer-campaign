@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "properties": {
+    "handle": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "Instagram",
+        "TikTok",
+        "YouTube Shorts",
+        "Multi-platform"
+      ]
+    },
+    "follower_count": {
+      "type": "number"
+    },
+    "engagement_rate": {
+      "type": "number"
+    },
+    "niche": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "audience_demographics": {
+      "type": "string"
+    },
+    "avg_views": {
+      "type": "number"
+    },
+    "ic_score": {
+      "type": "number"
+    },
+    "engagement_quality_score": {
+      "type": "number"
+    },
+    "niche_fit_score": {
+      "type": "number"
+    },
+    "audience_authenticity_score": {
+      "type": "number"
+    },
+    "content_consistency_score": {
+      "type": "number"
+    },
+    "brand_safety_score": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Prospected",
+        "Outreach Sent",
+        "Accepted",
+        "Brief Delivered",
+        "Content Submitted",
+        "Approved",
+        "Posted",
+        "Declined",
+        "No Response"
+      ]
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "Nano",
+        "Micro",
+        "Mid-tier"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "agreed_rate_gbp": {
+      "type": "number"
+    },
+    "deliverables": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Creator"
+}

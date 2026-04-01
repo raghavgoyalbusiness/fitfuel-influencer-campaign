@@ -1,0 +1,21 @@
+{
+  "app_id": "69ccdb90d1a95545382bdb15",
+  "slug": "untitled-app-382bdb15",
+  "pages": {
+    "Dashboard": {
+      "title": "Dashboard"
+    },
+    "Creators": {
+      "title": "Creators"
+    },
+    "Outreach": {
+      "title": "Outreach"
+    },
+    "Performance": {
+      "title": "Performance"
+    },
+    "Discovery": {
+      "title": "Discovery"
+    }
+  }
+}

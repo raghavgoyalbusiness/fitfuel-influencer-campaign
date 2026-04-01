@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "properties": {
+    "campaign_id": {
+      "type": "string"
+    },
+    "creator_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Outreach Sent",
+        "Accepted",
+        "Brief Delivered",
+        "Content Submitted",
+        "Approved",
+        "Posted",
+        "Declined",
+        "No Response"
+      ]
+    },
+    "agreed_rate_usd": {
+      "type": "number"
+    },
+    "deliverables": {
+      "type": "string"
+    },
+    "post_url": {
+      "type": "string"
+    },
+    "outreach_date": {
+      "type": "string"
+    },
+    "response_date": {
+      "type": "string"
+    },
+    "content_due_date": {
+      "type": "string"
+    },
+    "post_date": {
+      "type": "string"
+    },
+    "views": {
+      "type": "number"
+    },
+    "likes": {
+      "type": "number"
+    },
+    "comments": {
+      "type": "number"
+    },
+    "shares": {
+      "type": "number"
+    },
+    "saves": {
+      "type": "number"
+    },
+    "link_clicks": {
+      "type": "number"
+    },
+    "promo_redemptions": {
+      "type": "number"
+    },
+    "engagement_rate": {
+      "type": "number"
+    },
+    "emv_usd": {
+      "type": "number"
+    },
+    "cpe_usd": {
+      "type": "number"
+    },
+    "cpv_usd": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "CampaignCreator"
+}
